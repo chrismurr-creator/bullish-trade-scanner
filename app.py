@@ -173,7 +173,7 @@ if st.button("🚀 Run Daily Bullish Scan", type="primary"):
     with st.spinner("Analyzing setups and structuring Bull Call Spreads..."):
         client = genai.Client(api_key=api_key)
         response = client.models.generate_content(
-            model="gemini-2.5-pro",
+            model="gemini-3.8-flash",
             contents=user_prompt,
             config=types.GenerateContentConfig(
                 system_instruction=SYSTEM_PROMPT,
